@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Galería / Collage (TypeScript) — v3</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Galería de Imágenes</h1>
+      <nav class="actions">
+        <button id="toggleView" class="pill" aria-pressed="false" aria-label="Alternar vista collage">
+          Modo Collage
+        </button>
+      </nav>
+    </header>
+
+    <main id="app" data-view="single" tabindex="-1">
+      <!-- Vista Galería -->
+      <section class="gallery-view" aria-label="Vista galería">
+        <div class="full-img">
+          <img
+            class="displayed-img"
+            src="https://mdn.github.io/shared-assets/images/examples/learn/gallery/pic1.jpg"
+            alt="Primer plano de un ojo humano" />
+          <div class="overlay"></div>
+          <button class="dark pill" aria-pressed="true" aria-label="Oscurecer o aclarar">Darken</button>
+        </div>
+        <div class="thumb-bar" aria-label="Miniaturas"></div>
+      </section>
+
+      <!-- Vista Collage -->
+      <section class="collage-view" aria-label="Vista collage" hidden>
+        <div class="collage-grid" role="list"></div>
+      </section>
+    </main>
+
+    <script src="../dist/main.js" defer></script>
+  </body>
+</html>
